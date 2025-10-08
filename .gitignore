@@ -1,0 +1,36 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.db
+instance/
+.venv/
+.env
+.env.*.local
+
+# --- Node / React ---
+node_modules/
+dist/
+build/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# --- Vite/React cache ---
+.vite/
+.cache/
+
+# --- Mac / IDE ---
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# --- Frontend envs ---
+frontend/.env
+frontend/.env.*
+# --- Backend envs ---
+backend/.env
